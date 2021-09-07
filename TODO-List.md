@@ -9,3 +9,5 @@
 - [ ] Advanced C++ : ~ 11/12 (Fri)
 
 - [ ] raytracing.github.io/
+
+- [ ] 그 다음엔 뭐 할지 생각해보기!
