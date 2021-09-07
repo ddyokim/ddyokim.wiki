@@ -1,7 +1,9 @@
-[ ] __Genshin impact__ auto attendance check (by discord bot)
+### 💚🌱잔디를 심자🍀💚👩‍🌾
+***
+- [ ] __Genshin impact__ auto attendance check (by discord bot)
 
-[ ] Python : ~ 10/28 (Thu)
+- [ ] Python : ~ 10/28 (Thu)
 
-[ ] Flask로 백엔드 **아주 작은** 프로젝트
+- [ ] Flask로 백엔드 **아주 작은** 프로젝트
 
-[ ] Advanced C++ : ~ 11/12 (Fri)
+- [ ] Advanced C++ : ~ 11/12 (Fri)
